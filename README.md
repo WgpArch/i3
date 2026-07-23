@@ -17,18 +17,22 @@ A highly customized i3 window manager configuration with polybar and Rofi.
 
 ---
 
-## 📖 Documentation & Installation
+##  Documentation & Installation
 
 For full installation instructions, keybinds, polybar configuration, and theming details, please visit the **[Official Documentation Website](https://wgparch.github.io/i3/)**.
 
 ## 📸 Screenshots
 
-![Desktop](docs/screenshots/2026-06-25_14-05-28_1366x768.png)
-![Rofi Launcher](docs/screenshots/2026-06-25_10-44-33_selection.png)
+![Desktop](docs/screenshots/2026-07-23_14-53-09_1366x768.png)
+![Rofi Launcher](docs/screenshots/2026-07-23_14-53-41_1366x768.png)
+![Weather Module](docs/screenshots/2026-07-23_14-54-25_1366x768.png)
+![Calendar Module](docs/screenshots/2026-07-23_14-54-35_1366x768.png)
 
 ---
 
 ## ✨ Features
-- **Custom Polybar:** System monitoring, weather, and 11 workspaces.
-- **Cyberpunk Rofi Theme:** Custom `Indego.rasi` theme for the app launcher.
+- **Custom Polybar:** System monitoring, weather, calendar, network manager, and 11 workspaces.
+- **Cyberpunk Rofi Theme:** Custom `Indego.rasi` theme with purple/indigo color scheme.
+- **Interactive Modules:** Clickable weather, calendar, and network modules with Rofi menus.
 - **Scrot Integration:** Easy screenshot bindings with a 3-second delay.
+- **Font Awesome Icons:** Beautiful icons throughout the interface.

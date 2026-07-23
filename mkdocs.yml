@@ -18,7 +18,4 @@ nav:
   - Configuration: configuration.md
   - Gallery: gallery.md
 
-markdown_extensions:
-  - pymdownx.highlight
-  - pymdownx.superfences
-  - attr_list
+

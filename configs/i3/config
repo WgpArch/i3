@@ -35,7 +35,10 @@ assign [class="wine"] 1
 bindsym $mod+Shift+q kill
 
 # start rofi (a program launcher)
-bindsym $mod+p exec rofi -show drun -font 'Z003' -theme Indego.rasi -bw 2 -opacity 70
+bindsym $mod+p exec rofi -show drun -font 'Z003' -theme ~/.config/i3/rofi/Indego.rasi -bw 2 -opacity 70
+
+# Start nm-applet
+exec --no-startup-id sh -c 'sleep 2 && nm-applet --no-indicator'
 
 # change focus
 bindsym $mod+j focus left
@@ -50,10 +53,10 @@ bindsym $mod+Up focus up
 bindsym $mod+Right focus right
 
 # Screenshot bindings with scrot (3 second delay)
-bindsym $mod+Shift+s exec scrot -d 5 '/home/wgparch/Pictures/Screenshots/i3/%Y-%m-%d_%H-%M-%S_$wx$h.png' -e 'mv $f /home/wgparch/Pictures/Screenshots/i3/'
-bindsym $mod+Control+s exec scrot -d 5 -s '/home/wgparch/Pictures/Screenshots/i3/%Y-%m-%d_%H-%M-%S_selection.png' -e 'mv $f /home/wgparch/Pictures/Screenshots/i3/'
-bindsym Print exec scrot -d 3 '/home/wgparch/Pictures/Screenshots/i3/%Y-%m-%d_%H-%M-%S_$wx$h.png' -e 'mv $f /home/wgparch/Pictures/Screenshots/i3/'
-bindsym Shift+Print exec scrot -d 5 -s '/home/wgparch/Pictures/Screenshots/i3/%Y-%m-%d_%H-%M-%S_selection.png' -e 'mv $f /home/wgparch/Pictures/Screenshots/i3/'
+bindsym $mod+Shift+s exec scrot -d 3 -e 'mv $f /home/wgparch/Pictures/Screenshots/i3/' '/home/wgparch/Pictures/Screenshots/i3/%Y-%m-%d_%H-%M-%S_$wx$h.png'
+bindsym $mod+Control+s exec scrot -d 3 -s -e 'mv $f /home/wgparch/Pictures/Screenshots/i3/' '/home/wgparch/Pictures/Screenshots/i3/%Y-%m-%d_%H-%M-%S_selection.png'
+bindsym Print exec scrot -d 3 -e 'mv $f /home/wgparch/Pictures/Screenshots/i3/' '/home/wgparch/Pictures/Screenshots/i3/%Y-%m-%d_%H-%M-%S_$wx$h.png'
+bindsym Shift+Print exec scrot -d 3 -s -e 'mv $f /home/wgparch/Pictures/Screenshots/i3/' '/home/wgparch/Pictures/Screenshots/i3/%Y-%m-%d_%H-%M-%S_selection.png'
 
 # move focused window
 bindsym $mod+Shift+j move left
