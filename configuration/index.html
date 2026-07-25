@@ -372,6 +372,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -388,6 +406,47 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#i3-window-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        i3 Window Manager
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#polybar-status-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Polybar Status Bar
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -440,6 +499,36 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#i3-window-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        i3 Window Manager
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#polybar-status-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Polybar Status Bar
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -456,11 +545,22 @@
 
 
 <h1 id="configuration">Configuration</h1>
+<p>This repository contains a highly customized i3 window manager setup. Below is the breakdown of the configuration files:</p>
+<h3 id="i3-window-manager">i3 Window Manager</h3>
 <ul>
-<li><code>configs/i3/config</code>: Main i3 window manager configuration.</li>
-<li><code>configs/i3/rofi/Indego.rasi</code>: Custom Rofi theme.</li>
-<li><code>configs/polybar/config</code>: Polybar status bar configuration.</li>
-<li><code>configs/polybar/weather.py</code>: Python script for the weather module.</li>
+<li><code>configs/i3/config</code>: Main i3 window manager configuration file.</li>
+<li><code>configs/i3/rofi/Indego.rasi</code>: Custom Rofi theme configuration.</li>
+<li><code>configs/i3/rofi/launcher-bg.jpg</code>: Background image for the Rofi launcher.</li>
+<li><code>configs/i3/rofi/network-manager.sh</code>: Script for network management via Rofi.</li>
+</ul>
+<h3 id="polybar-status-bar">Polybar Status Bar</h3>
+<ul>
+<li><code>configs/polybar/config</code>: Main Polybar configuration file.</li>
+<li><code>configs/polybar/weather.py</code>: Python script fetching current weather data.</li>
+<li><code>configs/polybar/polybar_calendar.py</code>: Python script for calendar display.</li>
+<li><code>configs/polybar/click_weather.sh</code>: Click handler script for the weather module.</li>
+<li><code>configs/polybar/click_calendar.sh</code>: Click handler script for the calendar module.</li>
+<li><code>configs/polybar/network.sh</code>: Network status script for Polybar.</li>
 </ul>
 
 
